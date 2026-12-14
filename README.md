@@ -1,5 +1,7 @@
 # Projetos de Power BI — Portfólio
 
+**Projeto acadêmico do bootcamp de Analista de Dados da Generation Brasil.**
+
 Coleta de dashboards em Power BI, cada um com print do painel e diagrama do modelo de dados. O arquivo `.pbix` não está incluído; a apresentação é feita pelas imagens.
 
 ---
